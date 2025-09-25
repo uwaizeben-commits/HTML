@@ -1,0 +1,49 @@
+body{
+    margin: 0;
+    background-image: url(esocs\ church\ background.jfif);
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.5);
+    background-blend-mode: darken;
+}
+
+.Header{
+    display: flex;
+    justify-content: space-between;
+    padding: 0 10rem;
+}
+
+.Header ul{
+    display: flex;
+    list-style: none;
+}
+
+.Header li{
+    padding: 0 8px;
+}
+
+.Hero{
+    margin: 9rem 0 0 12rem;
+}
+
+.Hero h3{
+    font-size: 20px;
+    font-family: cursive;
+}
+
+.Hero h4{
+    font-size: 15px;
+    font-family: serif;
+}
+
+.Hero button{
+    background-color: #eb9d5d;
+    border: none;
+    height: 35px;
+    width: 130px;
+    border-top-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    font-weight: 900;
+    color: #fff;
+}
